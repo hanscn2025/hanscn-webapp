@@ -1,0 +1,17 @@
+# 1) 新项目目录
+mkdir hanscn-resource-center
+cd hanscn-resource-center
+
+# 2) 把 index.html 和 styles.css 保存到这个目录
+# （把上面内容粘贴保存）
+
+# 3) 初始化 git 并提交
+git init
+git add .
+git commit -m "Initial commit: HansCN resource center"
+
+# 4) 在 GitHub 创建一个仓库：`hanscn-resource-center`（在 github.com 上）
+# 然后将远程地址替换成你的仓库地址，例如：
+git remote add origin https://github.com/<your-username>/hanscn-resource-center.git
+git branch -M main
+git push -u origin main
